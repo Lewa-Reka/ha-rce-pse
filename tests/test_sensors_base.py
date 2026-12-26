@@ -5,7 +5,7 @@ from zoneinfo import ZoneInfo
 
 import pytest
 from unittest.mock import Mock, MagicMock
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.rce_pse.const import CONF_CHEAPEST_TIME_WINDOW_START, CONF_CHEAPEST_TIME_WINDOW_END, CONF_CHEAPEST_WINDOW_DURATION_HOURS
 from custom_components.rce_pse.price_calculator import PriceCalculator
