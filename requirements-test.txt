@@ -1,9 +1,6 @@
 # Testing dependencies for RCE PSE integration
 pytest-cov>=7.1.0
-pytest-homeassistant-custom-component>=0.13.375
-
-# Home Assistant core for testing
-homeassistant>=2026.10.4
+pytest-homeassistant[bluetooth]>=2026.12.3
 
 # Mock and testing utilities
 pytest-mock>=3.17.0
