@@ -515,7 +515,6 @@ class RCEConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):  # type: ignore[c
 
     VERSION = 3
     MINOR_VERSION = 0
-    CONNECTION_CLASS = config_entries.CONN_CLASS_CLOUD_POLL
 
     @staticmethod
     def async_get_options_flow(config_entry):
